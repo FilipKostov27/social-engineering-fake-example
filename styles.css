@@ -1,0 +1,108 @@
+/* Base styles and accessibility enhancements */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+header {
+  background-color: #003366;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+header .subtitle {
+  font-weight: normal;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  color: #d1e3f8;
+}
+
+/* Skip link appears when focused */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #0052a5;
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 1000;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.example {
+  background-color: #fff;
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.example h2 {
+  color: #003366;
+  margin-top: 0;
+}
+
+.example-img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: 4px;
+}
+
+/* Scam text uses a light red tint with high contrast border */
+.scam {
+  background-color: #fff1f0;
+  border-left: 4px solid #d4380d;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+/* Annotation section uses a yellow tint for warnings */
+.annotation {
+  background-color: #fff9e6;
+  border-left: 4px solid #b7950b;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+.annotation h3 {
+  margin-top: 0;
+}
+
+/* Tips section uses a green tint for safety tips */
+.tips {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4caf50;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+.tips h2 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 10px;
+  background-color: #fafafa;
+  border-top: 1px solid #eee;
+}
